@@ -5,9 +5,21 @@ permalink: /working-papers/
 author_profile: true
 ---
 
-<p class="page-intro page__lead">Working papers are listed here with local PDF copies and SSRN records. The entries below are ordered with the newest project first.</p>
+<p class="page-intro page__lead">Current research on political science in China, political succession, and state building. Paper downloads and conference records are linked where available.</p>
 
 <div class="entry-list">
+  <article id="discipline-by-design" class="entry-card entry-card--paper">
+    <div class="entry-card__body">
+      <p class="entry-card__eyebrow">Working Paper</p>
+      <h3 class="entry-card__title">Discipline by Design: How China's NSSF Reshapes Political Science</h3>
+      <p class="entry-card__meta">Duancheng Yang and Yuan Zhou</p>
+      <p class="entry-card__notes">Presented at the 122nd American Political Science Association Annual Meeting in Boston, Massachusetts, on September 6, 2026.</p>
+      <div class="entry-card__links">
+        <a href="https://apsanet.org/wp-content/uploads/2026/08/APSA-2026-Theme-Division-Panels-Related-and-Index.pdf.pdf#page=333" class="btn btn--small">APSA program</a>
+      </div>
+    </div>
+  </article>
+
   <article class="entry-card entry-card--paper">
     <div class="entry-card__body">
       <p class="entry-card__eyebrow">Working Paper</p>

@@ -7,11 +7,11 @@ redirect_from:
   - /about.html
 feature_row:
   - title: "Publications"
-    excerpt: "Selected journal articles and reviews on Chinese politics and historical political economy."
+    excerpt: "Selected journal articles, book chapters, and reviews."
     url: /publications/
     btn_label: "View publications"
   - title: "Working Papers"
-    excerpt: "Current projects with local PDFs and SSRN records."
+    excerpt: "Papers in progress on state building, political succession, and the study of politics in China."
     url: /working-papers/
     btn_label: "View working papers"
   - title: "Books"
@@ -60,8 +60,31 @@ feature_row:
 </section>
 
 <section class="home-section home-current-work">
+  <h2>Research Projects</h2>
+  <div class="home-highlight-list">
+    <article class="home-highlight">
+      <p class="entry-card__eyebrow">Principal Investigator · 2026–present · Ongoing</p>
+      <h3>The Resilience of the Unified State in Traditional China: Historical Stages and Comparative Patterns</h3>
+      <p lang="zh-CN">传统中国大一统国家韧性的阶段演进与模式比较研究</p>
+      <p>Annual Project, National Social Science Fund of China · Grant 26CZZ001.</p>
+    </article>
+    <article class="home-highlight">
+      <p class="entry-card__eyebrow">Principal Investigator · 2025–2026 · Completed</p>
+      <h3>Rebuilding the Unified State during the Wei, Jin, and Northern and Southern Dynasties: Implications for the Present</h3>
+      <p lang="zh-CN">魏晋南北朝的大一统国家重建及其现代启示研究</p>
+      <p>Commissioned by the Chenghai Institute of Global Development and Security, Renmin University of China · Project CHKT2025-QN006.</p>
+    </article>
+  </div>
+</section>
+
+<section class="home-section home-current-work">
   <h2>Current Work</h2>
   <div class="home-highlight-list">
+    <article class="home-highlight">
+      <p class="entry-card__eyebrow">Working Paper</p>
+      <h3><a href="{{ '/working-papers/' | relative_url }}#discipline-by-design">Discipline by Design</a></h3>
+      <p>With Yuan Zhou. We examine how China’s National Social Science Fund shapes political science. We presented the paper at the 2026 APSA Annual Meeting in Boston.</p>
+    </article>
     <article class="home-highlight">
       <p class="entry-card__eyebrow">Working Paper</p>
       <h3><a href="{{ '/working-papers/' | relative_url }}">Man May Propose, God Disposes</a></h3>
@@ -82,7 +105,7 @@ I received my PhD in political science from Renmin University of China in 2022. 
 
 My current teaching responsibilities include *Political Systems of Imperial China* (中国政治制度史), *Biographies and Evaluations of Characters in the Three Kingdoms and Two Jin Dynasties* (三国两晋人物评传), and *Thematic Research of Political Systems of Imperial China* (中国政治制度史专题研究).
 
-My work has appeared in peer-reviewed journals such as *Journal of Chinese Political Science*, *World Economics and Politics* (《世界经济与政治》), *Sociological Review of China* (《社会学评论》), *Fudan Political Science Review* (《复旦政治学评论》), and other journals. Published articles and reviews are listed on the [Publications]({{ '/publications/' | relative_url }}) page, and current working papers are available on the [Working Papers]({{ '/working-papers/' | relative_url }}) page.
+My work has appeared in peer-reviewed journals such as *Journal of Chinese Political Science*, *World Economics and Politics* (《世界经济与政治》), *Sociological Review of China* (《社会学评论》), *Fudan Political Science Review* (《复旦政治学评论》), and other journals. Selected articles, book chapters, and reviews are listed on the [Publications]({{ '/publications/' | relative_url }}) page, and current papers are listed on the [Working Papers]({{ '/working-papers/' | relative_url }}) page.
 
 I am also engaged in translation work, especially book-length works in historical sociology, nationalism, methodology, and contentious politics. Published and forthcoming book translations are listed on the [Books]({{ '/books/' | relative_url }}) page.
 
